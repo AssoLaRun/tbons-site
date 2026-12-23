@@ -19,16 +19,18 @@
     },
     {
       "nom": "Info Jeunes Réunion",
-      "logo": "/assets/img/uploads/infosjeunes.png"
+      "logo": "/assets/img/uploads/infosjeunes.png",
+      "lien": "https://jeunes360.re/"
     },
     {
       "nom": "ASFA – Hôpital d'Enfants",
       "logo": "/assets/img/uploads/structures_photo_logo_4703.gif",
-      "lien": ""
+      "lien": "https://www.asfa.re/"
     },
     {
       "nom": "Les Orateurs de Bourbon",
-      "logo": "/assets/img/uploads/1763523760136.jpeg"
+      "logo": "/assets/img/uploads/1763523760136.jpeg",
+      "lien": "https://www.instagram.com/lesorateursdebourbon/"
     }
   ],
   "lycees_titre": "Lycées participants au concours ARIL",
