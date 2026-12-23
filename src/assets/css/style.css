@@ -442,6 +442,16 @@ a:hover { color: var(--lagon-fonce); }
 .logo img { max-height: 64px; max-width: 100%; }
 .logo:hover, .logo:focus-visible { border-color: var(--lagon-clair); box-shadow: 0 8px 24px rgba(23, 63, 58, .08); transform: translateY(-2px); }
 
+/* Logos des médias (accueil et actualités) */
+.medias .petit-titre { margin-top: 0; }
+.medias__note { margin-top: 12px; font-size: 13px; color: var(--gris); }
+.actus + .medias { margin-top: clamp(40px, 5vw, 64px); }
+.medias:has(+ .actus) { margin-bottom: clamp(32px, 4vw, 48px); }
+@media (max-width: 700px) {
+  .medias .logos { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .medias .logo { padding: 8px; font-size: 12px; }
+}
+
 /* Cartes : légère ombre au survol */
 .carte--action:hover, .action-phare:hover { box-shadow: 0 12px 32px rgba(23, 63, 58, .12); }
 .actu__photo { transition: transform .35s ease; }
