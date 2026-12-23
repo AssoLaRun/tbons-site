@@ -11,9 +11,9 @@ Sak soir, pandan plizyèr mwa, bann bénévol lasosiasyon i ranplas azot par dé
 
 ## Kosa i fé
 
-- **Bann zistoir** : i rakont, i li for, pou voyazé san kit son lasanm.
-- **Bann zé** : zé d sosiété, kart ek ti aktivité, dapré laz ek lanvi sakinn.
 - **Bann kozé** : koz, ri, ékout. Défoi, in prézans i sifi.
+- **Bann zé** : zé d sosiété, kart ek ti aktivité, dapré laz ek lanvi sakinn.
+- **É défoi, bann zistoir** : in moman lektir, pou voyazé san kit son lasanm.
 
 ## Pou kosa « Konteurs Péï » ?
 

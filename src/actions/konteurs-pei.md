@@ -14,9 +14,9 @@ Chaque soir, pendant plusieurs mois, des bénévoles de l'association se relaien
 
 ## Au programme
 
-- **Des histoires** : contes et lectures à voix haute, pour s'évader sans quitter sa chambre.
-- **Des jeux** : jeux de société, cartes et petites activités, selon l'âge et l'envie de chacun.
 - **Des échanges** : discuter, rire, écouter. Parfois, une présence suffit.
+- **Des jeux** : jeux de société, cartes et petites activités, selon l'âge et l'envie de chacun.
+- **Et parfois, des histoires** : un moment de lecture, pour s'évader sans quitter sa chambre.
 
 ## Pourquoi « Konteurs Péï » ?
 
