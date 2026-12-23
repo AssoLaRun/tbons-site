@@ -5,7 +5,7 @@
   <h2 class="petit-titre">{{ medias.titre_rc if (lang == 'rc' and medias.titre_rc) else medias.titre }}{% if note_medias %} *{% endif %}</h2>
   <div class="logos">
     {% for m in medias.medias %}
-    {% if m.lien %}<a class="logo" href="{{ m.lien }}">{% else %}<div class="logo">{% endif %}
+    {% if m.lien %}<a class="logo" href="{{ m.lien }}" target="_blank" rel="noopener" aria-label="{{ m.nom }} (nouvel onglet)">{% else %}<div class="logo">{% endif %}
       {% if m.logo %}<img src="{{ m.logo }}" alt="{{ m.nom }}" loading="lazy">{% else %}<span>{{ m.nom }}</span>{% endif %}
     {% if m.lien %}</a>{% else %}</div>{% endif %}
     {% endfor %}

@@ -139,7 +139,7 @@ permalink: "{{ '/' if lang == 'fr' else '/rc/' }}"
     </div>
     <div class="logos">
       {% for p in partenaires.partenaires %}
-      {% if p.lien %}<a class="logo" href="{{ p.lien }}">{% else %}<div class="logo">{% endif %}
+      {% if p.lien %}<a class="logo" href="{{ p.lien }}" target="_blank" rel="noopener" aria-label="{{ p.nom }} (nouvel onglet)">{% else %}<div class="logo">{% endif %}
         {% if p.logo %}<img src="{{ p.logo }}" alt="{{ p.nom }}" loading="lazy">{% else %}<span>{{ p.nom }}</span>{% endif %}
       {% if p.lien %}</a>{% else %}</div>{% endif %}
       {% endfor %}
