@@ -6,4 +6,6 @@ categorie: Presse
 image: /assets/img/uploads/img_9579.jpeg
 lien_externe: https://imazpress.com/toute-l-actu/sainte-marie-to-be-or-not-subir-dechets
 brouillon: false
+projets:
+  - aril
 ---
