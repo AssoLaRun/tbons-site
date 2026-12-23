@@ -1,5 +1,5 @@
 ---
-titre: "[ImazzPress] Une association se rend à Maurice pour promouvoir la lutte
+titre: "[ImazPress] Une association se rend à Maurice pour promouvoir la lutte
   contre les discriminations"
 date: 2026-12-12
 categorie: Presse

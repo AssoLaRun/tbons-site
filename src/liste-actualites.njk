@@ -24,6 +24,7 @@ eleventyComputed:
   </div>
 </header>
 <div class="conteneur bloc--bas">
+  {% include "partials/medias.njk" %}
   <div class="grille grille--3 actus">
     {% for n in collections.actualites %}
     {% set evt = n.data.categorie == "Événement" %}

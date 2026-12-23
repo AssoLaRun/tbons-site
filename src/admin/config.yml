@@ -193,6 +193,25 @@ collections:
           - { name: lycees_titre, label: "Titre de la liste des lycées", widget: string }
           - { name: lycees, label: "Lycées participants", label_singular: "lycée", widget: list, field: { name: nom, label: "Nom du lycée", widget: string } }
 
+      - name: medias
+        label: "Logos des médias (accueil et actualités)"
+        file: src/_data/medias.json
+        fields:
+          - { name: titre, label: "Titre du bloc", widget: string }
+          - { name: titre_rc, label: "Titre du bloc en créole", widget: string, required: false }
+          - { name: note, label: "Note sous les logos (précédée d'un *)", widget: string, required: false }
+          - { name: note_rc, label: "Note en créole", widget: string, required: false }
+          - name: medias
+            label: "Médias"
+            label_singular: "média"
+            widget: list
+            required: false
+            summary: "{{fields.nom}}"
+            fields:
+              - { name: nom, label: "Nom", widget: string }
+              - { name: logo, label: "Logo (vide = nom affiché)", widget: image, required: false }
+              - { name: lien, label: "Site web", widget: string, required: false }
+
   # ---------- 2. Nos actions ----------
   - name: actions
     label: "Nos actions (FR)"

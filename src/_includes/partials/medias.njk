@@ -1,0 +1,15 @@
+{# Logos des médias : page d'accueil et page Actualités (liste gérée dans l'admin) #}
+{% if medias.medias.length %}
+{% set note_medias = medias.note_rc if (lang == 'rc' and medias.note_rc) else medias.note %}
+<div class="medias">
+  <h2 class="petit-titre">{{ medias.titre_rc if (lang == 'rc' and medias.titre_rc) else medias.titre }}{% if note_medias %} *{% endif %}</h2>
+  <div class="logos">
+    {% for m in medias.medias %}
+    {% if m.lien %}<a class="logo" href="{{ m.lien }}">{% else %}<div class="logo">{% endif %}
+      {% if m.logo %}<img src="{{ m.logo }}" alt="{{ m.nom }}" loading="lazy">{% else %}<span>{{ m.nom }}</span>{% endif %}
+    {% if m.lien %}</a>{% else %}</div>{% endif %}
+    {% endfor %}
+  </div>
+  {% if note_medias %}<p class="medias__note">* {{ note_medias }}</p>{% endif %}
+</div>
+{% endif %}
