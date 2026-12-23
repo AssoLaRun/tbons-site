@@ -6,4 +6,6 @@ categorie: Communiqué
 image: /assets/img/uploads/whatsapp-image-2026-12-11-at-06.45.23.jpeg
 lien_externe: https://docs.google.com/document/d/1iaJBfqd3Z6kYqtbUWkkoydsuf6oqrbLgIjwIU-SrovI/edit?usp=sharing
 brouillon: false
+projets:
+  - aril
 ---

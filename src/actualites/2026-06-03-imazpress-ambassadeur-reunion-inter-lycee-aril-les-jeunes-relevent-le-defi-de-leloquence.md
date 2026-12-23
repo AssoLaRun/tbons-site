@@ -6,4 +6,6 @@ categorie: Presse
 image: https://imazpress.com/thumbs/800x526/source/0364555001780550461.JPG.webp
 lien_externe: https://imazpress.com/actus-reunion/ambassadeur-reunion-inter-lycee-aril-les-jeunes-relevent-le-defi-de-l-eloquence
 brouillon: false
+projets:
+  - aril
 ---

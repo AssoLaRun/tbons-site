@@ -54,6 +54,9 @@ export default function (eleventyConfig) {
     api.getFilteredByGlob("src/actualites/*.md").filter(publie).sort((a, b) => b.date - a.date)
   );
 
+  // Actualités liées à une action (champ « Action(s) liée(s) » de l'admin)
+  eleventyConfig.addFilter("pourAction", (actus, slug) => (actus || []).filter((n) => [].concat(n.data.projets || []).includes(slug)));
+
   // Dates : « 18 septembre 2026 » / « 18 sèktanm 2026 »
   eleventyConfig.addFilter("dateFr", (d, lang = "fr") => {
     const x = new Date(d);

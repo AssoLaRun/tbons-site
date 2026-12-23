@@ -1,0 +1,6 @@
+{%- from "partials/macros.njk" import photo -%}
+<a class="actu" href="{{ n.data.lien_externe or n.url }}">
+  {{ photo(n.data.image, n.data.image_alt, t.photo_a_ajouter, "actu__photo") }}
+  <span class="actu__meta">{{ categories[lang][n.data.categorie] or n.data.categorie }} · {{ n.date | dateFr(lang) }}</span>
+  <h3>{{ n.data.titre }}</h3>
+</a>

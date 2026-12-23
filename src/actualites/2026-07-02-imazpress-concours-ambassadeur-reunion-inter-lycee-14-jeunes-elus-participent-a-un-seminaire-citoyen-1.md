@@ -6,4 +6,6 @@ categorie: Presse
 image: /assets/img/uploads/img_9951.jpeg
 lien_externe: https://youtu.be/7m3oyABUhaY?si=0IGNRM3zSsz5nBvi
 brouillon: false
+projets:
+  - aril
 ---

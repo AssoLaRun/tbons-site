@@ -7,4 +7,6 @@ lieu: Maurice
 image: /assets/img/uploads/photo-3-1-e1797074816636.webp
 lien_externe: https://freedom.fr/le-concours-ambassadeur-inter-lycee-de-la-reunion-sexporte-a-maurice/
 brouillon: false
+projets:
+  - aril
 ---

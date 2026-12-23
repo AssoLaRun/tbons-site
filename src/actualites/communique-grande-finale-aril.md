@@ -7,6 +7,8 @@ image: /assets/img/uploads/de3d15de-d02a-4eb9-8166-b19a1021e32b.jpeg
 image_alt: "Le jury d'exception accompagné des lauréats de cette édition "
 resume: ""
 lien_externe: ""
+projets:
+  - aril
 ---
 **La Grande Finale du concours Ambassadeur Réunion Inter-Lycées 2026 couronne cinq voix d'exception**
 

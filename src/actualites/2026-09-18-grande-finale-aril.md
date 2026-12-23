@@ -10,4 +10,6 @@ resume: >-
 
   L'aboutissement de plusieurs mois de travail et d'actions citoyennes en toute genre. 
 lien_externe: https://freedom.fr/ambassadeur-reunion-inter-lycees-2026-cinq-jeunes-distingues-lors-de-la-grande-finale-a-saint-andre/
+projets:
+  - aril
 ---

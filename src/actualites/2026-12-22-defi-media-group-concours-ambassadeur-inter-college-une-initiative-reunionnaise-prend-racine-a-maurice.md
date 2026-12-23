@@ -7,4 +7,6 @@ lieu: Maurice
 image: /assets/img/uploads/98984725-69169370.jpg
 lien_externe: https://www.instagram.com/share/IvRwIA1yH
 brouillon: false
+projets:
+  - aril
 ---

@@ -6,4 +6,6 @@ categorie: Presse
 image: /assets/img/uploads/photo-lyce-e-georges-brassens.jpeg
 lien_externe: https://imazpress.com/toute-l-actu/to-be-or-not-subir-lance-mobilisation-contre-harcelement
 brouillon: false
+projets:
+  - campagne-2026-face-au-harcelement-la-reunion-se-mobilise
 ---

@@ -6,4 +6,6 @@ categorie: Communiqué
 image: /assets/img/uploads/photo-e-quipe-be-ne-voles.jpeg
 lien_externe: https://docs.google.com/document/d/1tvwO1KGFh-OlVnLj7CDcjCEyoiw5tbKenDF4R28w3d0/edit?usp=sharing
 brouillon: false
+projets:
+  - campagne-2026-face-au-harcelement-la-reunion-se-mobilise
 ---

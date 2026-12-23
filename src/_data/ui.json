@@ -89,7 +89,9 @@
     "adherer": "Adhérer",
     "autre_langue_label": "Lir lo sit an kréol",
     "pied_loi": "Association loi 1901",
-    "decouvre_espace": "Découvrir ARIL"
+    "decouvre_espace": "Découvrir ARIL",
+    "action_presse": "Articles et communiqués",
+    "action_presse_plus": "Voir les autres articles"
   },
   "rc": {
     "menu_contact": "Kontak",
@@ -181,6 +183,8 @@
     "adherer": "Adéré",
     "autre_langue_label": "Lire le site en français",
     "pied_loi": "Lasosiasyon lwa 1901",
-    "decouvre_espace": "Dékouv l'ARIL"
+    "decouvre_espace": "Dékouv l'ARIL",
+    "action_presse": "Bann zartik ek kominiké",
+    "action_presse_plus": "Vwar lé zot zartik"
   }
 }

@@ -19,3 +19,18 @@ layout: base.njk
     {{ content | safe }}
   </div>
 </article>
+{%- set liees = collections.actualites | pourAction(page.fileSlug) -%}
+{% if liees.length %}
+<section class="bloc bloc--blanc" id="articles">
+  <div class="conteneur">
+    <h2 class="titre-section">{{ t.action_presse }}</h2>
+    <div class="grille grille--3 actus">{% for n in liees | limit(6) %}{% include "partials/carte-actu.njk" %}{% endfor %}</div>
+    {% if liees.length > 6 %}
+    <details class="actus-plus">
+      <summary class="bouton bouton--contour">{{ t.action_presse_plus }} ({{ liees.length - 6 }})</summary>
+      <div class="grille grille--3 actus">{% for n in liees %}{% if loop.index > 6 %}{% include "partials/carte-actu.njk" %}{% endif %}{% endfor %}</div>
+    </details>
+    {% endif %}
+  </div>
+</section>
+{% endif %}

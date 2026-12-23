@@ -6,4 +6,6 @@ categorie: Presse
 image: /assets/img/uploads/capture-d-e-cran-2026-10-24-a-12.04.52.png
 lien_externe: https://imazpress.com/toute-l-actu/to-be-or-not-subir-hopital-des-enfants
 brouillon: false
+projets:
+  - konteurs-pei
 ---
