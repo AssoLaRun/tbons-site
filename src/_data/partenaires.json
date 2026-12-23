@@ -33,14 +33,56 @@
       "lien": "https://www.instagram.com/lesorateursdebourbon/"
     }
   ],
-  "lycees_titre": "Lycées participants au concours ARIL",
+  "lycees_titre": "Lycées participants au concours ARIL (édition 2026)",
   "lycees": [
-    "Lycée Georges Brassens",
-    "Lycée Leconte de Lisle",
-    "Lycée Levavasseur",
-    "Lycée P. Pignolet de Fresne Rivière",
-    "Lycée Ambroise Vollard",
-    "Lycée Jean Hinglo",
-    "Lycée Paul Moreau"
+    {
+      "nom": "Lycée Georges Brassens",
+      "commune": "Saint-Denis",
+      "latitude": -20.90393,
+      "longitude": 55.48422,
+      "lien": "https://lycee-georgesbrassens.re/"
+    },
+    {
+      "nom": "Lycée Leconte de Lisle",
+      "commune": "Saint-Denis",
+      "latitude": -20.88739,
+      "longitude": 55.46976,
+      "lien": "https://etab.ac-reunion.fr/lyc-leconte-de-lisle"
+    },
+    {
+      "nom": "Lycée Levavasseur",
+      "commune": "Saint-Denis",
+      "latitude": -20.88396,
+      "longitude": 55.44871,
+      "lien": "https://ensemble-scolaire-levavasseur.re/"
+    },
+    {
+      "nom": "Lycée P. Pignolet de Fresne Rivière",
+      "commune": "Les Trois-Bassins",
+      "latitude": -21.10346,
+      "longitude": 55.30213,
+      "lien": "https://etab.ac-reunion.fr/lyc-trois-bassins"
+    },
+    {
+      "nom": "Lycée Ambroise Vollard",
+      "commune": "Saint-Pierre",
+      "latitude": -21.34236,
+      "longitude": 55.49025,
+      "lien": "https://etab.ac-reunion.fr/lyc-ambroise-vollard"
+    },
+    {
+      "nom": "Lycée Jean Hinglo",
+      "commune": "Le Port",
+      "latitude": -20.94906,
+      "longitude": 55.29197,
+      "lien": "https://etab.ac-reunion.fr/lyc-jean-hinglo"
+    },
+    {
+      "nom": "Lycée Paul Moreau",
+      "commune": "Bras-Panon",
+      "latitude": -21.00228,
+      "longitude": 55.68271,
+      "lien": "https://etab.ac-reunion.fr/lyc-paul-moreau"
+    }
   ]
 }

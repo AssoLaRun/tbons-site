@@ -1,0 +1,24 @@
+{# Carte des lycées ARIL : dessin de l'île intégré au site, aucun service de carte externe #}
+{% set C = carte_reunion %}
+<div class="carte-lycees" data-carte-lycees>
+  <div class="carte-lycees__ile">
+    <svg viewBox="0 0 {{ C.largeur }} {{ C.hauteur }}" aria-hidden="true" focusable="false">
+      <g class="carte-lycees__communes">
+        {% for c in C.communes %}<path d="{{ c.d }}"{% if partenaires.lycees | aLycee(c.nom) %} class="est-participante"{% endif %}/>
+        {% endfor %}
+      </g>
+      {% for l in partenaires.lycees %}{% if l.latitude and l.longitude %}
+      <g class="repere" data-lycee="{{ loop.index }}" transform="translate({{ l | carteX(C) }} {{ l | carteY(C) }})"><circle r="17"/><text dy=".36em">{{ loop.index }}</text></g>
+      {% endif %}{% endfor %}
+    </svg>
+    <p class="carte-lycees__bulle" hidden></p>
+  </div>
+  <ol class="carte-lycees__liste">
+    {% for l in partenaires.lycees %}
+    <li data-lycee="{{ loop.index }}">
+      <span class="carte-lycees__num" aria-hidden="true">{{ loop.index }}</span>
+      <span class="carte-lycees__nom">{% if l.lien %}<a href="{{ l.lien }}" target="_blank" rel="noopener" aria-label="{{ l.nom }} (nouvel onglet)">{{ l.nom }}</a>{% else %}{{ l.nom }}{% endif %}<small>{{ l.commune }}</small></span>
+    </li>
+    {% endfor %}
+  </ol>
+</div>

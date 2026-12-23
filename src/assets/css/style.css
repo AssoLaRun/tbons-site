@@ -452,6 +452,34 @@ a:hover { color: var(--lagon-fonce); }
   .medias .logo { padding: 8px; font-size: 12px; }
 }
 
+/* Carte des lycées ARIL */
+.carte-lycees { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: center; }
+.carte-lycees__ile { position: relative; width: 100%; max-width: 560px; margin-inline: auto; }
+.carte-lycees__ile svg { display: block; width: 100%; height: auto; overflow: visible; }
+.carte-lycees__communes path { fill: var(--sable-fonce); stroke: var(--sable); stroke-width: 3; stroke-linejoin: round; }
+.carte-lycees__communes .est-participante { fill: var(--lagon-clair); }
+.repere { cursor: pointer; }
+.repere circle { fill: var(--lagon); stroke: #fff; stroke-width: 3; transition: fill .15s ease, r .15s ease; }
+.repere text { fill: #fff; font: 700 19px var(--texte); text-anchor: middle; pointer-events: none; }
+.repere.est-actif circle { fill: var(--jaune); r: 23px; }
+.repere.est-actif text { fill: var(--encre); }
+.carte-lycees__bulle { position: absolute; transform: translate(-50%, calc(-100% - 20px)); max-width: 220px; width: max-content; padding: 8px 14px; border-radius: 12px; background: var(--encre); color: var(--sable); font-size: 14px; font-weight: 600; line-height: 1.3; text-align: center; pointer-events: none; z-index: 2; }
+.carte-lycees__bulle[hidden] { display: none; }
+.carte-lycees__liste { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.carte-lycees__liste li { display: flex; align-items: center; gap: 14px; padding: 10px 14px; border-radius: 14px; border: 1px solid transparent; cursor: pointer; transition: background .15s ease, border-color .15s ease; }
+.carte-lycees__liste li.est-actif { background: var(--blanc); border-color: var(--trait); }
+.carte-lycees__num { flex: none; width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--lagon); color: #fff; font-size: 14px; font-weight: 700; }
+.est-actif .carte-lycees__num { background: var(--jaune); color: var(--encre); }
+.carte-lycees__nom { font-weight: 600; }
+.carte-lycees__nom a { color: var(--encre); text-underline-offset: 4px; text-decoration-color: var(--lagon-clair); }
+.carte-lycees__nom small { display: block; font-size: 13px; font-weight: 400; color: var(--gris); }
+@media (max-width: 860px) { .carte-lycees { grid-template-columns: 1fr; } }
+@media (max-width: 700px) {
+  .repere circle { r: 23px; }
+  .repere.est-actif circle { r: 32px; }
+  .repere text { font-size: 27px; }
+}
+
 /* Cartes : légère ombre au survol */
 .carte--action:hover, .action-phare:hover { box-shadow: 0 12px 32px rgba(23, 63, 58, .12); }
 .actu__photo { transition: transform .35s ease; }

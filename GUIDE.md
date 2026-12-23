@@ -70,7 +70,7 @@ Allez sur `https://tobeornot-subir.com/admin/`.
 |---|---|
 | **Infos clés & page d'accueil**, puis *Infos clés* | Logo, e-mail, téléphone, adresse, liens HelloAsso (don et adhésion), réseaux sociaux, kit presse |
 | **Infos clés & page d'accueil**, puis *Page d'accueil* | Titre et grande photo, chiffres clés, 3 engagements, bloc lycéens, bloc soutien |
-| **Infos clés & page d'accueil**, puis *Partenaires* | Logos et noms des partenaires, liste des lycées ARIL |
+| **Infos clés & page d'accueil**, puis *Partenaires* | Logos et noms des partenaires, liste et carte des lycées ARIL |
 | **Infos clés & page d'accueil**, puis *Logos des médias* | Logos des médias affichés sur l'accueil et la page Actualités (sans logo, le nom s'affiche) |
 | **Nos actions** | Une fiche par projet : photo, résumé, texte détaillé. Cocher « Projet phare » affiche la grande carte sur l'accueil. |
 | **Actualités & presse** | Événements, articles de presse, interventions, communiqués. Pour un article de presse, collez le lien : la carte renverra directement vers le média. |

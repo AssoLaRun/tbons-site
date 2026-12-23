@@ -146,9 +146,7 @@ permalink: "{{ '/' if lang == 'fr' else '/rc/' }}"
     </div>
     {% if partenaires.lycees.length %}
     <p class="petit-titre">{{ P.lycees_titre or partenaires.lycees_titre }}</p>
-    <ul class="pastilles">
-      {% for l in partenaires.lycees %}<li>{{ l }}</li>{% endfor %}
-    </ul>
+    {% include "partials/carte-lycees.njk" %}
     {% endif %}
   </div>
 </section>

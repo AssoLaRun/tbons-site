@@ -37,6 +37,26 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
+  // Carte des lycées ARIL : un point et sa ligne dans la liste s'allument ensemble
+  document.querySelectorAll("[data-carte-lycees]").forEach((carte) => {
+    const bulle = carte.querySelector(".carte-lycees__bulle");
+    const svg = carte.querySelector("svg");
+    const activer = (num) => {
+      carte.querySelectorAll("[data-lycee]").forEach((el) => el.classList.toggle("est-actif", el.dataset.lycee === num));
+      const repere = carte.querySelector(`.repere[data-lycee="${num}"]`);
+      bulle.hidden = !repere;
+      if (!repere) return;
+      const ligne = carte.querySelector(`li[data-lycee="${num}"]`);
+      bulle.textContent = `${ligne.querySelector("a, .carte-lycees__nom").firstChild.textContent.trim()} · ${ligne.querySelector("small").textContent}`;
+      const m = repere.transform.baseVal.getItem(0).matrix;
+      const { width, height } = svg.viewBox.baseVal;
+      bulle.style.left = `clamp(110px, ${(m.e / width) * 100}%, calc(100% - 110px))`;
+      bulle.style.top = `${(m.f / height) * 100}%`;
+    };
+    const cible = (e) => { const el = e.target.closest("[data-lycee]"); if (el && !el.classList.contains("est-actif")) activer(el.dataset.lycee); };
+    ["pointerover", "focusin", "click"].forEach((t) => carte.addEventListener(t, cible));
+  });
+
   // Carrousel du bureau
   const piste = document.querySelector(".bureau__piste");
   if (piste) {

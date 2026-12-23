@@ -79,6 +79,11 @@ export default function (eleventyConfig) {
     return existe ? cible : lang === "rc" ? "/" : "/rc/";
   });
 
+  // Carte des lycées : place un point (latitude, longitude) sur le dessin de l'île
+  eleventyConfig.addFilter("carteX", (l, c) => Math.round(c.marge + (l.longitude - c.lon0) * c.kx));
+  eleventyConfig.addFilter("carteY", (l, c) => Math.round(c.marge + (c.lat1 - l.latitude) * c.ky));
+  eleventyConfig.addFilter("aLycee", (lycees, commune) => (lycees || []).some((l) => l.commune === commune));
+
   return {
     dir: { input: "src", includes: "_includes", data: "_data", output: "_site" },
     markdownTemplateEngine: "njk",
