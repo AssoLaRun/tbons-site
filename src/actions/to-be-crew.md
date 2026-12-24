@@ -13,8 +13,8 @@ galerie:
     legende: Au bal du lycée Mémona Hintermann-Afféjee
     legende_rc: Bal lisé Mémona Hintermann-Afféjee
   - photo: /assets/img/uploads/to-be-crew-scene.jpg
-    legende: Sur scène
-    legende_rc: Si la sèn
+    legende: À la finale d'Eloquentia La Réunion
+    legende_rc: Final Eloquentia La Rényon
   - photo: /assets/img/uploads/to-be-crew-pepites.jpg
     legende: Aux Pépites de l'alternance
     legende_rc: Pépites de l'alternance
@@ -62,9 +62,9 @@ Côté styles, le groupe mélange les influences : danse commerciale, hip-hop, a
 
 ## Les temps forts de 2026
 
-* **Bal de fin d'année du lycée Mémona Hintermann-Afféjee** : une prestation devant les élèves, pour clore l'année scolaire.
 * **16 juin, finale d'Eloquentia La Réunion** : le groupe sur la scène du concours d'éloquence.
 * **24 juin et 10 juillet, castings à l'Université de La Réunion** : deux matinées pour rencontrer de nouveaux danseurs et agrandir l'équipe.
+* **Juillet, bal de fin d'année du lycée Mémona Hintermann-Afféjee** : une prestation devant les élèves, pour clore l'année scolaire.
 * **1er août, ramassage de déchets** : plusieurs danseurs mobilisés avec l'association, pour 6,4 tonnes de déchets ramassées.
 * **6 septembre, Féestival Geek**, au Moufia.
 * **18 septembre, Grande Finale du concours [ARIL](/actions/aril/)** : un show aux côtés des ambassadeurs, au Parc du Colosse.

@@ -20,9 +20,9 @@ Dann group i mélanz bann stil : dans komèrsyal, hip-hop, afro, dancehall, sals
 
 ## Bann gran moman 2026
 
-* **Bal fin d'ané lisé Mémona Hintermann-Afféjee** : in prèstasyon divan bann zélèv, pou fini lané skolèr.
 * **16 zwin, final Eloquentia La Rényon** : lo group si la sèn konkour élokans.
 * **24 zwin ek 10 zilié, kasting Liniversité La Rényon** : dé matiné pou rankont bann nouvo dansèr.
+* **Zilié, bal fin d'ané lisé Mémona Hintermann-Afféjee** : in prèstasyon divan bann zélèv, pou fini lané skolèr.
 * **1é out, ramasaz salté** : plizyèr dansèr la done la min ansanm lasosiasyon, 6,4 tonn salté la été ramasé.
 * **6 sèktanm, Féestival Geek**, Moufia.
 * **18 sèktanm, Gran Final konkour [ARIL](/rc/actions/aril/)** : in show ansanm bann anbasadèr, Park Kolos.
