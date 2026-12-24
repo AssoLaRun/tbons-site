@@ -1,7 +1,7 @@
 ---
 titre: "[Communiqué] La grande finale du concours Ambassadeur Réunion
   Inter-Lycée (ARIL)"
-date: 2026-09-01
+date: 2026-09-18
 categorie: Communiqué
 image: /assets/img/uploads/de3d15de-d02a-4eb9-8166-b19a1021e32b.jpeg
 image_alt: "Le jury d'exception accompagné des lauréats de cette édition "

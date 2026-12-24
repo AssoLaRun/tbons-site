@@ -4,7 +4,7 @@ date: 2026-12-16
 categorie: Communiqué
 image: /assets/img/partage.jpg
 lien_externe: ""
-brouillon: false
+brouillon: true
 ---
 Ce mercredi 16 décembre 2026, sept jeunes de l'association To Be or Not Subir (TBONS) se sont rendus à l'EHPAD de l'Association Saint-François d'Assise (ASFA), à Saint-Denis, pour offrir des roses à une dizaine de résidents. Un geste simple, à l'approche des fêtes, pour rappeler aux gramouns qu'ils ne sont pas oubliés.
 
