@@ -8,6 +8,44 @@ image: /assets/img/uploads/to-be-crew-groupe.jpg
 image_alt: Les membres de To Be Crew réunis pour une photo de groupe
 phare: false
 ordre: 4
+galerie:
+  - photo: /assets/img/uploads/to-be-crew-bal-mha.jpg
+    legende: Au bal du lycée Mémona Hintermann-Afféjee
+    legende_rc: Bal lisé Mémona Hintermann-Afféjee
+  - photo: /assets/img/uploads/to-be-crew-scene.jpg
+    legende: Sur scène
+    legende_rc: Si la sèn
+  - photo: /assets/img/uploads/to-be-crew-pepites.jpg
+    legende: Aux Pépites de l'alternance
+    legende_rc: Pépites de l'alternance
+equipe:
+  titre: L'équipe
+  titre_rc: Lékip
+  intro: Celles et ceux qui font avancer le groupe.
+  intro_rc: Bann moun i fé avans lo group.
+  membres:
+    - nom: Thomas DALLEAU
+      fonction: Main leader
+      photo: /assets/img/uploads/to-be-crew-thomas.jpg
+      texte: Thomas donne la vision du groupe et impulse sa direction.
+      texte_rc: Thomas i done la vizion lo group é i mont shemin.
+    - nom: Mathias DENISET
+      fonction: Performance leader
+      photo: /assets/img/uploads/to-be-crew-mathias.jpg
+      texte: Mathias pousse le groupe vers l'excellence.
+      texte_rc: Mathias i pous lo group pou li done son méyèr.
+    - nom: Axelle RAZAFINDRABE
+      fonction: Music lead
+      photo: /assets/img/uploads/to-be-crew-axelle.jpg
+    - nom: Ludivine LATARTE
+      fonction: Coach sportive
+      photo: /assets/img/uploads/to-be-crew-ludivine.jpg
+      texte: Ludivine renforce le mental et le physique des danseurs.
+      texte_rc: Ludivine i ranfors lo mantal ek lo fizik bann dansèr.
+    - nom: Talycia THOMAS
+      fonction: Secrétaire
+      fonction_rc: Sékrétèr
+      photo: /assets/img/uploads/to-be-crew-talycia.jpg
 ---
 ## Danser pour inspirer
 
@@ -34,14 +72,6 @@ Côté styles, le groupe mélange les influences : danse commerciale, hip-hop, a
 * **24 octobre, Kwir Dance Camp** : une journée de danse et de partage avec plusieurs chorégraphes.
 * **26 novembre, Pépites de l'alternance** : une prestation à l'invitation du MEDEF Réunion.
 * **20 décembre, défilé du 20 Désanm** à Saint-Denis, avec le quartier de La Source.
-
-## L'équipe
-
-* **Thomas Dalleau**, main leader
-* **Mathias Deniset**, performance leader
-* **Axelle Razafindrabe**, music lead
-* **Ludivine Latarte**, coach sportive
-* **Talycia Thomas**, secrétaire
 
 ## Et demain ?
 

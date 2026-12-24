@@ -452,6 +452,14 @@ a:hover { color: var(--lagon-fonce); }
   .medias .logo { padding: 8px; font-size: 12px; }
 }
 
+/* Pages de projet : photos (même hauteur en ligne, empilées sur téléphone) */
+.galerie { display: flex; gap: 20px; align-items: flex-start; padding-bottom: clamp(48px, 6vw, 80px); }
+.galerie figure { margin: 0; flex: var(--ratio, 1) 1 0; min-width: 0; }
+.galerie img { display: block; width: 100%; height: auto; border-radius: 20px; }
+.galerie figcaption { margin-top: 10px; font-size: 14px; color: var(--gris); }
+@media (max-width: 700px) { .galerie { flex-direction: column; } .galerie figure { flex: none; } }
+article:has(+ .bureau) + .bureau:has(+ #articles) { margin-bottom: 0; }
+
 /* Pages d'action : articles et communiqués liés */
 article:has(+ #articles) { padding-bottom: clamp(48px, 6vw, 80px); }
 .actus-plus { margin-top: 40px; }

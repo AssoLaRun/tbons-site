@@ -54,6 +54,9 @@ export default function (eleventyConfig) {
     api.getFilteredByGlob("src/actualites/*.md").filter(publie).sort((a, b) => b.date - a.date)
   );
 
+  // Fiche française d'un projet (photos et équipe partagées avec la version créole)
+  eleventyConfig.addFilter("ficheParSlug", (fiches, slug) => (fiches || []).find((f) => f.fileSlug === slug));
+
   // Actualités liées à une action (champ « Action(s) liée(s) » de l'admin)
   eleventyConfig.addFilter("pourAction", (actus, slug) => (actus || []).filter((n) => [].concat(n.data.projets || []).includes(slug)));
 

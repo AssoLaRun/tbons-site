@@ -31,14 +31,6 @@ Dann group i mélanz bann stil : dans komèrsyal, hip-hop, afro, dancehall, sals
 * **26 novanm, Pépites de l'alternance** : in prèstasyon si linvitasyon MEDEF Réunion.
 * **20 désanm, défilé 20 Désanm** Sin-Dni, ansanm kartyé La Source.
 
-## Lékip
-
-* **Thomas Dalleau**, main leader
-* **Mathias Deniset**, performance leader
-* **Axelle Razafindrabe**, music lead
-* **Ludivine Latarte**, coach sportive
-* **Talycia Thomas**, sékrétèr
-
 ## É domin ?
 
 To Be Crew i vé kré son prop korégrafi ek spéktak, é fé bann zatelyé la dans dann bann kartyé La Rényon. Pli tar, lo group i vé donn bann kour régilyé é nana in landrwa pou bann zénes aprann.

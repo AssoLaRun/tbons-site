@@ -57,6 +57,12 @@ document.addEventListener("DOMContentLoaded", () => {
     ["pointerover", "focusin", "click"].forEach((t) => carte.addEventListener(t, cible));
   });
 
+  // Galerie d'un projet : photos entières, de même hauteur sur une ligne
+  document.querySelectorAll(".galerie img").forEach((img) => {
+    const caler = () => img.naturalHeight && img.closest("figure").style.setProperty("--ratio", img.naturalWidth / img.naturalHeight);
+    img.complete ? caler() : img.addEventListener("load", caler);
+  });
+
   // Carrousel du bureau
   const piste = document.querySelector(".bureau__piste");
   if (piste) {

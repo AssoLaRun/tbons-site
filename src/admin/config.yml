@@ -236,6 +236,39 @@ collections:
       - { name: ordre, label: "Ordre d'affichage", widget: number, value_type: int, default: 10 }
       - { name: brouillon, label: "Brouillon (non publié)", widget: boolean, default: false, required: false }
       - { name: body, label: "Présentation détaillée", widget: markdown }
+      - name: galerie
+        label: "Photos (sous le texte)"
+        label_singular: "photo"
+        widget: list
+        required: false
+        summary: "{{fields.legende}}"
+        fields:
+          - { name: photo, label: "Photo", widget: image }
+          - { name: legende, label: "Légende", widget: string, required: false }
+          - { name: legende_rc, label: "Légende en créole", widget: string, required: false }
+      - name: equipe
+        label: "Cartes de l'équipe (sous les photos)"
+        widget: object
+        collapsed: true
+        required: false
+        fields:
+          - { name: titre, label: "Titre", widget: string, required: false, default: "L'équipe" }
+          - { name: titre_rc, label: "Titre en créole", widget: string, required: false, default: "Lékip" }
+          - { name: intro, label: "Phrase d'introduction", widget: string, required: false }
+          - { name: intro_rc, label: "Phrase d'introduction en créole", widget: string, required: false }
+          - name: membres
+            label: "Membres (glisser pour changer l'ordre)"
+            label_singular: "membre"
+            widget: list
+            required: false
+            summary: "{{fields.nom}} – {{fields.fonction}}"
+            fields:
+              - { name: nom, label: "Prénom et nom", widget: string }
+              - { name: fonction, label: "Rôle", widget: string }
+              - { name: fonction_rc, label: "Rôle en créole", widget: string, required: false }
+              - { name: photo, label: "Photo (portrait, idéalement vertical)", widget: image, required: false }
+              - { name: texte, label: "Présentation (s'affiche au clic)", widget: text, required: false }
+              - { name: texte_rc, label: "Présentation en créole", widget: text, required: false }
 
   # ---------- 3. Actualités ----------
   - name: actualites

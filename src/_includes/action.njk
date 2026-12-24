@@ -3,7 +3,7 @@ layout: base.njk
 ---
 {%- from "partials/macros.njk" import photo -%}
 {%- set t = ui[lang] -%}
-{%- set fr = collections.actions | selectattr("fileSlug", "equalto", page.fileSlug) | first -%}
+{%- set fr = collections.actions | ficheParSlug(page.fileSlug) -%}
 {%- set img = image or (fr.data.image if fr) -%}
 <article>
   <header class="page-entete">
@@ -18,7 +18,18 @@ layout: base.njk
   <div class="conteneur conteneur--etroit prose">
     {{ content | safe }}
   </div>
+  {% if fr and fr.data.galerie and fr.data.galerie.length %}
+  <div class="conteneur galerie">
+    {% for g in fr.data.galerie %}{% set legende = g.legende_rc if (lang == 'rc' and g.legende_rc) else g.legende %}
+    <figure><img src="{{ g.photo }}" alt="{{ legende }}" decoding="async">{% if legende %}<figcaption>{{ legende }}</figcaption>{% endif %}</figure>
+    {% endfor %}
+  </div>
+  {% endif %}
 </article>
+{% if fr and fr.data.equipe and fr.data.equipe.membres and fr.data.equipe.membres.length %}
+{% set bureau = fr.data.equipe %}
+{% include "partials/bureau.njk" %}
+{% endif %}
 {%- set liees = collections.actualites | pourAction(page.fileSlug) -%}
 {% if liees.length %}
 <section class="bloc bloc--blanc" id="articles">
