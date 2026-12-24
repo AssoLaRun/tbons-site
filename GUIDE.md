@@ -72,8 +72,8 @@ Allez sur `https://tobeornot-subir.com/admin/`.
 | **Infos clés & page d'accueil**, puis *Page d'accueil* | Titre et grande photo, chiffres clés, 3 engagements, bloc lycéens, bloc soutien |
 | **Infos clés & page d'accueil**, puis *Partenaires* | Logos et noms des partenaires, liste et carte des lycées ARIL |
 | **Infos clés & page d'accueil**, puis *Logos des médias* | Logos des médias affichés sur l'accueil et la page Actualités (sans logo, le nom s'affiche) |
-| **Nos actions** | Une fiche par projet : photo, résumé, texte détaillé. Cocher « Projet phare » affiche la grande carte sur l'accueil. |
-| **Actualités & presse** | Événements, articles de presse, interventions, communiqués. Pour un article de presse, collez le lien : la carte renverra directement vers le média. Le champ « Action(s) liée(s) » affiche aussi l'article en bas de la page de l'action. |
+| **Nos projets** | Une fiche par projet : photo, résumé, texte détaillé. Cocher « Projet phare » affiche la grande carte sur l'accueil. |
+| **Actualités & presse** | Événements, articles de presse, interventions, communiqués. Pour un article de presse, collez le lien : la carte renverra directement vers le média. Le champ « Projet(s) lié(s) » affiche aussi l'article en bas de la page du projet. |
 | **Pages** | Qui sommes-nous, Espace lycéen, Nous soutenir, Contact, Mentions légales |
 
 - **Photos** : cliquez sur le champ image, puis sur *Téléverser*. Préférez du JPG de moins de 500 Ko, 1600 px de large au maximum. Vous pouvez les compresser sur https://squoosh.app.
