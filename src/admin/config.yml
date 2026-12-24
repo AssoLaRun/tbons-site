@@ -194,8 +194,8 @@ collections:
           - { name: lycees, label: "Lycées participants", label_singular: "lycée", widget: list, summary: "{{fields.nom}} ({{fields.commune}})", fields: [
               { name: nom, label: "Nom du lycée", widget: string },
               { name: commune, label: "Commune", widget: select, options: ["Bras-Panon", "Cilaos", "L'Entre-Deux", "L'Étang-Salé", "La Plaine-des-Palmistes", "La Possession", "Le Port", "Le Tampon", "Les Avirons", "Les Trois-Bassins", "Petite-Île", "Saint-André", "Saint-Benoît", "Saint-Denis", "Saint-Joseph", "Saint-Leu", "Saint-Louis", "Saint-Paul", "Saint-Philippe", "Saint-Pierre", "Sainte-Marie", "Sainte-Rose", "Sainte-Suzanne", "Salazie"] },
-              { name: latitude, label: "Latitude (ex. -20.90393)", widget: number, value_type: float, step: any, required: false, hint: "Dans Google Maps, clic droit sur le lycée : le premier nombre est la latitude, le second la longitude. Vide = lycée dans la liste, sans point sur la carte." },
-              { name: longitude, label: "Longitude (ex. 55.48422)", widget: number, value_type: float, step: any, required: false },
+              { name: latitude, label: "Latitude (ex. -20.90393)", widget: number, value_type: float, step: 0.00001, required: false, hint: "Dans Google Maps, clic droit sur le lycée : le premier nombre est la latitude, le second la longitude. Vide = lycée dans la liste, sans point sur la carte." },
+              { name: longitude, label: "Longitude (ex. 55.48422)", widget: number, value_type: float, step: 0.00001, required: false },
               { name: lien, label: "Site web", widget: string, required: false }] }
 
       - name: medias
